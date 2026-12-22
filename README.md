@@ -1,3 +1,5 @@
+# 20261223 099C by Leon
+- signal log 的 scode／sno 濾掉逗號
 # 20261126 099C by Leon
 # 20260915 099C by Leon
 - 工程APP顯示調整
